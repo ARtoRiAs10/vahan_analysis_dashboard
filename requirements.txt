@@ -1,0 +1,6 @@
+streamlit
+pandas
+plotly
+selenium
+tqdm
+huggingface_hub
